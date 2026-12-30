@@ -10,12 +10,12 @@
 
 ```bash
 composer install
-copy .env.example .env
+copy env.example.txt .env
 php artisan key:generate
 php artisan serve
 ```
 
-الأمر copy لنظام Windows (Command Prompt)، وفي PowerShell يعمل أيضاً. في Linux وmacOS استخدم cp .env.example .env بدل copy.
+الأمر copy لنظام Windows (Command Prompt)، وفي PowerShell يعمل أيضاً. في Linux وmacOS استخدم cp env.example.txt .env بدل copy.
 
 افتح http://127.0.0.1:8000 في المتصفح. لا حاجة إلى npm أو php artisan migrate أو تشغيل MySQL.
 
@@ -41,7 +41,7 @@ php artisan route:list --except-vendor
 ## التسليم
 
 - ارفع محتويات مجلد المشروع (وليس الملف المضغوط نفسه) إلى مستودع GitHub عام. لا ترفع .env ولا vendor.
-- تأكد من رفع .env.example وcomposer.json وcomposer.lock وartisan ومجلدات app وbootstrap وconfig وroutes وpublic وstorage وresources.
+- تأكد من رفع env.example.txt وcomposer.json وcomposer.lock وartisan ومجلدات app وbootstrap وconfig وroutes وpublic وstorage وresources.
 - أرفق رابط المستودع ولقطات شاشة للرئيسية والقائمة والتفاصيل والخطأ ونتيجة أمر المسارات على Classroom.
 - المتطلب الإضافي المنفّذ: فلترة المنتجات بالتصنيف مع القيد whereIn.
 
