@@ -1,0 +1,16 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #202b37;
+}
+.welcome-box {
+    background-color: #e3efff;
+    border-right: 5px solid #0d6efd;
+}
+.navbar .nav-link.active {
+    color: white;
+    border-bottom: 2px solid #68b6ff;
+}
+.card {
+    border-color: #dce2e8;
+}
